@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../../../Downloads/billing_extracted/POSBilling/src/POSBilling.Core/POSBilling.Core.csproj" />
+  <Project Path="../../../Downloads/billing_extracted/POSBilling/src/POSBilling.Infrastructure/POSBilling.Infrastructure.csproj" />
+  <Project Path="../../../Downloads/billing_extracted/POSBilling/src/POSBilling.Web/POSBilling.Web.csproj" />
+</Solution>
